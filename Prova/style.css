@@ -1,0 +1,35 @@
+.maior{background-color:rgb(59, 59, 75) ;
+       width: 100%;
+       height: 100%;
+       align-items: center;
+       justify-content: center;
+       display: flex;}
+
+#card {background-color: rgb(51, 54, 66);
+      height: 500px;
+      width: 300px;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      display: flex;}
+
+#imagem{background-color: rgb(255, 8, 0);
+        width: 250px;
+        height: 210px;
+        justify-items: center;
+        display: flex;}
+        
+#nome{background-color: rgb(233, 135, 54);
+        width: 250px;
+        height: 40px;
+        justify-items: center;
+        display: flex;
+        font-size: 12;}
+
+#email{background-color: rgb(251, 255, 0);
+       width: 150px;
+       height: 30px;
+       justify-items: center;
+       align-items: center;
+       display: flex;
+       font-size: 8;}
